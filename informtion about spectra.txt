@@ -1,0 +1,8 @@
+
+I make a short cut on C:\Users\LOKESH MISHRA\AppData\Local\Programs named : SPECTRA GPT 
+WHICH GO TO THE E:\DOING ALL HERE\Spectra chatbot Folder and run's the python file name run_chatbot.py
+and this file runs the spectra_chatgpt
+
+
+*********************************
+ if I have to delete completely then follow this path do it.
